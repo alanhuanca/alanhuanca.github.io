@@ -156,3 +156,6 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;
 .reveal.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 @media(min-width:861px){.contact-grid .ccard:last-child{grid-column:span 2}}
+.grid6{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:1000px){.grid6{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.grid6{grid-template-columns:1fr}}
